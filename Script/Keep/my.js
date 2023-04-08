@@ -1,3 +1,3 @@
 let obj = JSON.parse($response.body);
-obj.data.floatingInfo = {}
+obj.data.floatingInfo = {};
 $done({ body: JSON.stringify(obj) });
